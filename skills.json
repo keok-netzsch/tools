@@ -8,8 +8,8 @@
     "use_when": "You need a presentation, a report, a memo or an internal tool page that must look like the company.",
     "command": "/techcolab-deck",
     "status": "beta",
-    "version": "6a2310d",
-    "date": "2026-12-03",
+    "version": "60a55a7",
+    "date": "2026-12-07",
     "basis": "Published to the team folder for a controlled test.",
     "ships": [
       "SKILL.md",
