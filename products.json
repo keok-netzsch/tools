@@ -517,8 +517,8 @@
     },
     "lifecycle": {
       "state": "beta",
-      "version": "2.19.0",
-      "date": "2026-11-14",
+      "version": "2.25.1",
+      "date": "2026-12-08",
       "source": "Registry, read from the tool's own version file"
     },
     "roadmap": [
@@ -1049,8 +1049,8 @@
     },
     "lifecycle": {
       "state": "beta",
-      "version": "1.48.11",
-      "date": "2026-12-07",
+      "version": "1.48.12",
+      "date": "2026-12-09",
       "source": "Registry, read from the tool's own version file"
     },
     "roadmap": [
